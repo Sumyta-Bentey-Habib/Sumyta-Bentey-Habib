@@ -27,7 +27,7 @@
 > **SPECIALIZATION:** JavaScript Ecosystem · Web Application Development  
 > **MISSION:** Building scalable, maintainable, and user-focused software.
 
-Hey! I'm Sumyta Bentey Habib, a Computer Science and Engineering student and a developer who enjoys turning ideas into functional web applications.
+Hey! I'm Sumyta Bentey Habib, a Computer Science and Engineering grad and a developer who enjoys turning ideas into functional web applications.
 
 I primarily work with the JavaScript ecosystem, building responsive user interfaces, integrating APIs, implementing authentication and authorization, and developing full-stack applications.
 
